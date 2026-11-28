@@ -3,9 +3,9 @@
 The rule from the brief: any tools, AI included, but the taste has to be mine. This log records every place AI was used, what I asked for, and whether the result was **kept**, **changed** or **binned**. It feeds part 7 of the Loom ("where AI did and didn't help").
 
 **Tools used**
-- **Claude (Claude Code, desktop app):** research, audit, writing, Figma building through the Figma MCP (Plugin API), and the Next.js build.
-- **Figma AI image generation (via the Figma MCP):** one photo, for the "real people" art direction.
-- **Figma MCP screenshots and headless Chrome:** checking the work visually at 1440, 834 and 390.
+- **An AI coding assistant:** research, audit, writing, building in Figma through its plugin API, and the Next.js build.
+- **AI image generation inside Figma:** one photo, for the "real people" art direction.
+- **Automated screenshots (Figma and a headless browser):** checking the work visually at 1440, 834 and 390.
 
 ---
 
@@ -16,15 +16,15 @@ The rule from the brief: any tools, AI included, but the taste has to be mine. T
 | 1 | Read the brief PDF and turn it into a task list (`TASKS.md`) and a rule book (`RULES.md`). | Clear plan with timeboxes, and a three-way check (buyer, user, category) for every decision. | **Kept.** I added the "no em dash" rule myself. |
 | 2 | Create the Figma pages in order (Audit, Explorations, Style Tile, Components, Hero, Motion Notes). | Named, ordered pages. | **Kept.** I later split the Style Tile and Components into 02.a and 02.b. |
 | 3 | Audit phished.io: full-page screenshots, palette from the live CSS, type, hero copy word for word. | Exact hex values with usage counts, the verbatim copy, and the finding that white on #50BCBD is 2.3:1 (fails AA). | **Kept.** This became `AUDIT.md` and the 00 Audit page. |
-| 4 | Scan competitors (KnowBe4, Hoxhunt, Cofense, SoSafe) for shared clichés. | Dark bases, glowing particles, alarm red, code rain; SoSafe as the light, product-led exception. | **Kept.** |
+| 4 | Scan four leading competitors for shared clichés. | Dark bases, glowing particles, alarm red, code rain; one competitor as the light, product-led exception. | **Kept.** |
 | 5 | Recommend the best colours for the brief and explain why. | Several options, including a second accent. | **Changed.** I questioned whether teal really reads as "phishing" and whether to change it, tried marigold, then decided on **teal only**. |
 
 ## 2. Explorations
 
 | # | What I asked AI to do | Result | Verdict |
 |---|---|---|---|
-| 6 | Tell me whether Firecrawl's site structure would work for Phished. | A fair yes, with caveats. | **Kept as input.** |
-| 7 | Start explorations with "Firecrawl structure but warmer". | Too close to Firecrawl's actual page. | **Binned.** I kept only the quiet background grid, which became Direction A's rails, cells and + markers. |
+| 6 | Tell me whether a reference site's structure (a developer-tools product) would work for Phished. | A fair yes, with caveats. | **Kept as input.** |
+| 7 | Start explorations with "that reference's structure, but warmer". | Too close to the reference's actual page. | **Binned.** I kept only the quiet background grid, which became Direction A's rails, cells and + markers. |
 | 8 | Try marigold as an accent across every direction. | Marigold fought the teal and pulled toward warning signs. | **Binned.** Teal only; shape carries the meaning instead (ring = look here, fill = safe). |
 | 9 | Make three new directions. | Generic, and dated next to the live market. | **Binned.** I asked for a study of modern product sites instead. |
 | 10 | Rebuild directions from real modern sites, buildable in Next.js. | Four directions; I chose **A (the catch)** and **B (the platform tour)**. | **Kept A and B.** |
@@ -51,7 +51,7 @@ The rule from the brief: any tools, AI included, but the taste has to be mine. T
 
 | # | What I asked AI to do | Result | Verdict |
 |---|---|---|---|
-| 19 | Build the three heroes (A, B, B Bold) in Next.js. | One app, routes `/a`, `/b`, `/b-bold`, Framer Motion per the motion specs, reduced-motion support. | **Changed.** The first build was approximate. |
+| 19 | Build the three heroes (A, B, B Bold) in Next.js. | One app, routes `/a`, `/b`, `/b-bold`, animation library driven by the motion specs, reduced-motion support. | **Changed.** The first build was approximate. |
 | 20 | Make it exactly match the Figma frames. | Rebuilt from values read out of Figma (padding, type, colours, shadows) at all three breakpoints. | **Kept.** |
 | 21 | Fix the heavy strokes I spotted on Hero A. | Two or three lines were stacked on the top and left edges; now one 1px line each. | **Kept.** |
 
@@ -72,7 +72,7 @@ The rule from the brief: any tools, AI included, but the taste has to be mine. T
 
 ## Where AI didn't help
 
-- **Taste.** Its first explorations were generic, and it copied Firecrawl too literally. The directions only got good once I pushed back and picked.
+- **Taste.** Its first explorations were generic, and it copied a reference site too literally. The directions only got good once I pushed back and picked.
 - **Colour judgement.** It was happy to add marigold; the teal-only decision was mine.
 - **Truthfulness.** It invented a certification claim (ISO 27001 · SOC 2) that a security buyer would spot instantly. Every claim now comes from Phished's own site.
 - **Restraint.** B Bold's first teal field was too heavy, and the first fish was too flat to carry the human side. Both needed my eye.
