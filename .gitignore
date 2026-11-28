@@ -17,3 +17,6 @@ CONTACTS.local.md
 
 # OS
 .DS_Store
+
+# Next.js generated
+next-env.d.ts
