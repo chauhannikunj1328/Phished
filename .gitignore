@@ -1,0 +1,19 @@
+# Dependencies and build output
+node_modules/
+.next/
+out/
+build/
+*.tsbuildinfo
+.vercel/
+
+# Secrets and local-only files
+.env*
+*.pem
+CONTACTS.local.md
+.claude/
+
+# Client brief (not for a public repo)
+*.pdf
+
+# OS
+.DS_Store
