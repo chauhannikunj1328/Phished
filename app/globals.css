@@ -62,20 +62,18 @@ p, h1, h2, h3 { margin: 0; }
 
 /* ---------- Nav ---------- */
 .nav { display: flex; align-items: center; justify-content: space-between; padding: 20px 48px; position: relative; z-index: 5; }
-.nav-a { padding: 20px 120px; background: var(--bg-page); border-bottom: 1px solid var(--border-default); }
 .nav-links { display: flex; gap: 32px; }
 .nav-links a, .nav-actions > a:first-child { font-size: 14px; line-height: 130%; font-weight: 500; }
 .nav-links a:hover { color: var(--text-accent); }
 .nav-actions { display: flex; align-items: center; gap: 20px; }
 .nav-menu { display: none; width: 22px; height: 22px; padding: 0; background: none; border: 0; color: var(--text-primary); cursor: pointer; }
 @media (max-width: 1023px) {
-  .nav, .nav-a { padding: 20px 32px; }
+  .nav { padding: 20px 32px; }
   .nav-links, .nav-actions { display: none; }
   .nav-menu { display: block; }
 }
 @media (max-width: 639px) {
   .nav { padding: 20px; }
-  .nav-a { padding: 20px 16px; }
 }
 
 /* ---------- Buttons ---------- */
@@ -121,7 +119,7 @@ p, h1, h2, h3 { margin: 0; }
 /* ---------- Index page ---------- */
 .index { max-width: 960px; margin: 0 auto; padding: 72px 24px; }
 .index h1 { font-size: 46px; letter-spacing: -0.04em; margin: 16px 0 8px; }
-.index-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 40px; }
+.index-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-top: 40px; }
 .index-card { background: var(--bg-surface); border: 1px solid var(--border-default); border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 10px; transition: border-color 150ms ease-out; }
 .index-card:hover { border-color: var(--brand-primary); }
 .index-card h2 { margin: 0; font-size: 22px; letter-spacing: -0.02em; }

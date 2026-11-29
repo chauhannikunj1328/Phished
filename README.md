@@ -7,7 +7,6 @@ A visual direction for Phished: style tile, hero (desktop, tablet, mobile) and m
 | Route | Hero |
 |---|---|
 | `/b-bold` | Chosen direction: B Bold, the platform tour on a teal fade |
-| `/a` | Direction A, the catch (not chosen) |
 | `/b` | Direction B, light (not chosen) |
 
 ## Run locally
